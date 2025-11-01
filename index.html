@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PortfolioGram</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              dark: {
+                bg: '#121212',
+                'bg-secondary': '#1e1e1e',
+                'border': '#2d2d2d',
+                'text': '#e0e0e0',
+                'text-secondary': '#a0a0a0',
+                'accent': '#3a86ff'
+              },
+              light: {
+                bg: '#fafafa',
+                'bg-secondary': '#ffffff',
+                'border': '#dbdbdb',
+                'text': '#262626',
+                'text-secondary': '#8e8e8e',
+                'accent': '#0095f6'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none; /* IE and Edge */
+        scrollbar-width: none; /* Firefox */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "zod": "https://cdn.jsdelivr.net/npm/zod@3.23.8/lib/index.mjs",
+    "react-hook-form": "https://cdn.jsdelivr.net/npm/react-hook-form@7.52.1/dist/index.esm.mjs",
+    "@hookform/resolvers/zod": "https://cdn.jsdelivr.net/npm/@hookform/resolvers/zod@3.9.0/dist/zod.mjs",
+    "@hookform/resolvers/": "https://aistudiocdn.com/@hookform/resolvers@^5.2.2/",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@^2.78.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-light-bg dark:bg-dark-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
